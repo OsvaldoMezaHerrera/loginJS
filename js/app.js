@@ -1,9 +1,16 @@
-let btnsumar = document.getElementById('sumar');
-function realizarSuma(){
-    let numero1 = parseFloat(document.getElementById("numero1").value);
-    let numero2 = parseFloat(document.getElementById("numero2").value);
+let btningresar = document.getElementById("btningresar");
+function ingresar(){
+    let correo = document.getElementById("correo").value;
+    let numero2 = document.getElementById("contrasena").value;
     let mostrarResultado = document.getElementById("mostarResultado");
-    let resultado = numero1 + numero2;
-    mostrarResultado.innerHTML = "<p>El resultado es: " + resultado + "</p>";
+    
+    if(correo ==""|| contrasena ==""){
+        mostrarResultado.innerHTML = "<p>El correo o la contraseña estan incompletos</p>";
+    }
+    else{
+        mostrarResultado.innerHTML = "<p>Se logeo corectamente</p>";
+    }
+
 }
-btnsumar.addEventListener("click",realizarSuma);
+
+btningresar.addEventListener("click", ingresar);
